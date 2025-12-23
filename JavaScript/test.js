@@ -1,1 +1,1 @@
-console.log("JavaScript Branch - Version 1");
+console.log("JavaScript Branch - Version 2);
